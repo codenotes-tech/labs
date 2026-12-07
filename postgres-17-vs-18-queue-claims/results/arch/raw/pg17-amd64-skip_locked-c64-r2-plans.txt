@@ -1,0 +1,119 @@
+-- after reseed
+Update on public.jobs j (actual time=6.592..6.691 rows=1 loops=1)
+  Output: j.id
+  Buffers: shared hit=22 dirtied=4
+  CTE picked
+    ->  Limit (actual time=1.416..1.474 rows=1 loops=1)
+          Output: jobs.id, jobs.run_at, jobs.ctid
+          Buffers: shared hit=6 dirtied=1
+          ->  LockRows (actual time=1.326..1.329 rows=1 loops=1)
+                Output: jobs.id, jobs.run_at, jobs.ctid
+                Buffers: shared hit=6 dirtied=1
+                ->  Index Scan using jobs_runnable_idx on public.jobs (actual time=0.249..0.252 rows=1 loops=1)
+                      Output: jobs.id, jobs.run_at, jobs.ctid
+                      Filter: (jobs.status = 'queued'::text)
+                      Buffers: shared hit=4
+  ->  Nested Loop (actual time=2.709..2.765 rows=1 loops=1)
+        Output: 'done'::text, now(), j.ctid, picked.*
+        Inner Unique: true
+        Buffers: shared hit=10 dirtied=1
+        ->  CTE Scan on picked (actual time=2.457..2.513 rows=1 loops=1)
+              Output: picked.*, picked.id
+              Buffers: shared hit=6 dirtied=1
+        ->  Index Scan using jobs_pkey on public.jobs j (actual time=0.021..0.022 rows=1 loops=1)
+              Output: j.ctid, j.id
+              Index Cond: (j.id = picked.id)
+              Buffers: shared hit=4
+Planning:
+  Buffers: shared hit=132 dirtied=2
+Planning Time: 23.650 ms
+Execution Time: 9.244 ms
+Update on public.jobs j (actual time=0.197..0.199 rows=1 loops=1)
+  Output: j.id
+  Buffers: shared hit=17
+  CTE picked
+    ->  Limit (actual time=0.033..0.034 rows=1 loops=1)
+          Output: jobs.id, jobs.run_at, jobs.ctid
+          Buffers: shared hit=5
+          ->  LockRows (actual time=0.033..0.033 rows=1 loops=1)
+                Output: jobs.id, jobs.run_at, jobs.ctid
+                Buffers: shared hit=5
+                ->  Index Scan using jobs_runnable_idx on public.jobs (actual time=0.008..0.008 rows=1 loops=1)
+                      Output: jobs.id, jobs.run_at, jobs.ctid
+                      Filter: (jobs.status = 'queued'::text)
+                      Buffers: shared hit=4
+  ->  Nested Loop (actual time=0.079..0.080 rows=1 loops=1)
+        Output: 'done'::text, now(), j.ctid, picked.*
+        Inner Unique: true
+        Buffers: shared hit=9
+        ->  CTE Scan on picked (actual time=0.072..0.073 rows=1 loops=1)
+              Output: picked.*, picked.id
+              Buffers: shared hit=5
+        ->  Index Scan using jobs_pkey on public.jobs j (actual time=0.005..0.005 rows=1 loops=1)
+              Output: j.ctid, j.id
+              Index Cond: (j.id = picked.id)
+              Buffers: shared hit=4
+Planning:
+  Buffers: shared hit=10
+Planning Time: 0.155 ms
+Execution Time: 0.219 ms
+
+-- after the run
+Update on public.jobs j (actual time=8.558..8.659 rows=1 loops=1)
+  Output: j.id
+  Buffers: shared hit=750
+  CTE picked
+    ->  Limit (actual time=3.350..3.411 rows=1 loops=1)
+          Output: jobs.id, jobs.run_at, jobs.ctid
+          Buffers: shared hit=740
+          ->  LockRows (actual time=3.260..3.264 rows=1 loops=1)
+                Output: jobs.id, jobs.run_at, jobs.ctid
+                Buffers: shared hit=740
+                ->  Index Scan using jobs_runnable_idx on public.jobs (actual time=1.724..1.728 rows=1 loops=1)
+                      Output: jobs.id, jobs.run_at, jobs.ctid
+                      Filter: (jobs.status = 'queued'::text)
+                      Buffers: shared hit=739
+  ->  Nested Loop (actual time=4.712..4.769 rows=1 loops=1)
+        Output: 'done'::text, now(), j.ctid, picked.*
+        Inner Unique: true
+        Buffers: shared hit=744
+        ->  CTE Scan on picked (actual time=4.440..4.497 rows=1 loops=1)
+              Output: picked.*, picked.id
+              Buffers: shared hit=740
+        ->  Index Scan using jobs_pkey on public.jobs j (actual time=0.024..0.024 rows=1 loops=1)
+              Output: j.ctid, j.id
+              Index Cond: (j.id = picked.id)
+              Buffers: shared hit=4
+Planning:
+  Buffers: shared hit=135
+Planning Time: 23.114 ms
+Execution Time: 11.231 ms
+Update on public.jobs j (actual time=1.192..1.194 rows=1 loops=1)
+  Output: j.id
+  Buffers: shared hit=751
+  CTE picked
+    ->  Limit (actual time=1.065..1.066 rows=1 loops=1)
+          Output: jobs.id, jobs.run_at, jobs.ctid
+          Buffers: shared hit=740
+          ->  LockRows (actual time=1.065..1.065 rows=1 loops=1)
+                Output: jobs.id, jobs.run_at, jobs.ctid
+                Buffers: shared hit=740
+                ->  Index Scan using jobs_runnable_idx on public.jobs (actual time=1.060..1.061 rows=1 loops=1)
+                      Output: jobs.id, jobs.run_at, jobs.ctid
+                      Filter: (jobs.status = 'queued'::text)
+                      Buffers: shared hit=739
+  ->  Nested Loop (actual time=1.116..1.117 rows=1 loops=1)
+        Output: 'done'::text, now(), j.ctid, picked.*
+        Inner Unique: true
+        Buffers: shared hit=744
+        ->  CTE Scan on picked (actual time=1.109..1.110 rows=1 loops=1)
+              Output: picked.*, picked.id
+              Buffers: shared hit=740
+        ->  Index Scan using jobs_pkey on public.jobs j (actual time=0.005..0.005 rows=1 loops=1)
+              Output: j.ctid, j.id
+              Index Cond: (j.id = picked.id)
+              Buffers: shared hit=4
+Planning:
+  Buffers: shared hit=11
+Planning Time: 0.166 ms
+Execution Time: 1.218 ms

@@ -1,0 +1,40 @@
+pgbench (18.7 (Debian 18.7-1.pgdg13+5))
+progress: 1.0 s, 4052.5 tps, lat 6.389 ms stddev 21.502, 0 failed
+progress: 2.0 s, 7369.0 tps, lat 4.337 ms stddev 2.835, 0 failed
+progress: 3.0 s, 8022.8 tps, lat 3.985 ms stddev 2.319, 0 failed
+progress: 4.0 s, 7849.7 tps, lat 4.067 ms stddev 2.406, 0 failed
+progress: 5.0 s, 7923.0 tps, lat 4.028 ms stddev 2.249, 0 failed
+progress: 6.0 s, 8323.0 tps, lat 3.838 ms stddev 2.039, 0 failed
+progress: 7.0 s, 8117.8 tps, lat 3.933 ms stddev 2.125, 0 failed
+progress: 8.0 s, 8185.2 tps, lat 3.898 ms stddev 2.025, 0 failed
+progress: 9.0 s, 8055.7 tps, lat 3.962 ms stddev 2.006, 0 failed
+progress: 10.0 s, 7605.8 tps, lat 4.199 ms stddev 2.347, 0 failed
+progress: 11.0 s, 7556.3 tps, lat 4.222 ms stddev 2.206, 0 failed
+progress: 12.0 s, 7579.1 tps, lat 4.210 ms stddev 2.038, 0 failed
+progress: 13.0 s, 7755.1 tps, lat 4.111 ms stddev 2.017, 0 failed
+progress: 14.0 s, 7328.0 tps, lat 4.332 ms stddev 2.226, 0 failed
+progress: 15.0 s, 7148.3 tps, lat 4.493 ms stddev 2.558, 0 failed
+progress: 16.0 s, 7336.2 tps, lat 4.346 ms stddev 2.242, 0 failed
+progress: 17.0 s, 7389.7 tps, lat 4.322 ms stddev 2.104, 0 failed
+progress: 18.0 s, 7324.8 tps, lat 4.358 ms stddev 2.104, 0 failed
+progress: 19.0 s, 7253.0 tps, lat 4.399 ms stddev 2.054, 0 failed
+progress: 20.0 s, 6847.8 tps, lat 4.645 ms stddev 2.414, 0 failed
+progress: 21.0 s, 6970.8 tps, lat 4.586 ms stddev 2.257, 0 failed
+progress: 22.0 s, 6590.6 tps, lat 4.836 ms stddev 2.433, 0 failed
+progress: 23.0 s, 6866.5 tps, lat 4.640 ms stddev 2.196, 0 failed
+progress: 24.0 s, 6601.1 tps, lat 4.837 ms stddev 2.303, 0 failed
+progress: 25.0 s, 6154.5 tps, lat 5.181 ms stddev 2.547, 0 failed
+progress: 26.0 s, 6424.3 tps, lat 4.884 ms stddev 2.303, 0 failed
+transaction type: /sql/workloads/skip_locked.sql
+scaling factor: 1
+query mode: simple
+number of clients: 32
+number of threads: 4
+maximum number of tries: 1
+number of transactions per client: 6000
+number of transactions actually processed: 192000/192000
+number of failed transactions: 0 (0.000%)
+latency average = 4.341 ms
+latency stddev = 3.865 ms
+initial connection time = 188.475 ms
+tps = 7282.655132 (without initial connection time)

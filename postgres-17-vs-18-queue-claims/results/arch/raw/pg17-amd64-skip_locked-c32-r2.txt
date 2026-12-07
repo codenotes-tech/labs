@@ -1,0 +1,45 @@
+pgbench (17.12 (Debian 17.12-1.pgdg13+1))
+progress: 1.0 s, 3728.2 tps, lat 7.006 ms stddev 21.128, 0 failed
+progress: 2.0 s, 6753.7 tps, lat 4.733 ms stddev 2.727, 0 failed
+progress: 3.0 s, 6916.7 tps, lat 4.615 ms stddev 2.577, 0 failed
+progress: 4.0 s, 6981.8 tps, lat 4.572 ms stddev 2.341, 0 failed
+progress: 5.0 s, 6922.0 tps, lat 4.616 ms stddev 2.408, 0 failed
+progress: 6.0 s, 7078.6 tps, lat 4.508 ms stddev 2.305, 0 failed
+progress: 7.0 s, 7110.5 tps, lat 4.483 ms stddev 2.175, 0 failed
+progress: 8.0 s, 7048.9 tps, lat 4.522 ms stddev 2.137, 0 failed
+progress: 9.0 s, 6989.1 tps, lat 4.564 ms stddev 2.187, 0 failed
+progress: 10.0 s, 6388.0 tps, lat 4.994 ms stddev 2.884, 0 failed
+progress: 11.0 s, 6767.0 tps, lat 4.708 ms stddev 2.227, 0 failed
+progress: 12.0 s, 6533.3 tps, lat 4.882 ms stddev 2.310, 0 failed
+progress: 13.0 s, 6679.9 tps, lat 4.775 ms stddev 2.254, 0 failed
+progress: 14.0 s, 6529.8 tps, lat 4.886 ms stddev 2.334, 0 failed
+progress: 15.0 s, 6541.7 tps, lat 4.882 ms stddev 2.285, 0 failed
+progress: 16.0 s, 5970.3 tps, lat 5.331 ms stddev 2.797, 0 failed
+progress: 17.0 s, 6300.6 tps, lat 5.065 ms stddev 2.444, 0 failed
+progress: 18.0 s, 6215.2 tps, lat 5.129 ms stddev 2.391, 0 failed
+progress: 19.0 s, 6227.2 tps, lat 5.115 ms stddev 2.360, 0 failed
+progress: 20.0 s, 5787.6 tps, lat 5.492 ms stddev 2.723, 0 failed
+progress: 21.0 s, 5832.6 tps, lat 5.477 ms stddev 2.511, 0 failed
+progress: 22.0 s, 5535.4 tps, lat 5.753 ms stddev 3.423, 0 failed
+progress: 23.0 s, 5850.0 tps, lat 5.451 ms stddev 2.554, 0 failed
+progress: 24.0 s, 5875.8 tps, lat 5.421 ms stddev 2.484, 0 failed
+progress: 25.0 s, 5683.1 tps, lat 5.604 ms stddev 2.616, 0 failed
+progress: 26.0 s, 5639.1 tps, lat 5.661 ms stddev 2.625, 0 failed
+progress: 27.0 s, 5712.8 tps, lat 5.567 ms stddev 2.610, 0 failed
+progress: 28.0 s, 5569.8 tps, lat 5.726 ms stddev 2.691, 0 failed
+progress: 29.0 s, 5484.3 tps, lat 5.810 ms stddev 2.688, 0 failed
+progress: 30.0 s, 5395.9 tps, lat 5.909 ms stddev 2.899, 0 failed
+progress: 31.0 s, 5419.1 tps, lat 5.001 ms stddev 2.539, 0 failed
+transaction type: /sql/workloads/skip_locked.sql
+scaling factor: 1
+query mode: simple
+number of clients: 32
+number of threads: 4
+maximum number of tries: 1
+number of transactions per client: 6000
+number of transactions actually processed: 192000/192000
+number of failed transactions: 0 (0.000%)
+latency average = 5.098 ms
+latency stddev = 3.893 ms
+initial connection time = 180.154 ms
+tps = 6202.172408 (without initial connection time)

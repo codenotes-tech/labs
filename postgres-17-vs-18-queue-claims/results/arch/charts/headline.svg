@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">
+<rect width="760" height="460" fill="#ffffff"/>
+<text x="70" y="28" font-size="16" font-weight="600" fill="#111">SKIP LOCKED claims per second: native vs emulated images (median of 3)</text>
+<line x1="70" x2="740" y1="350" y2="350" stroke="#e5e7eb"/><text x="62" y="354" text-anchor="end" fill="#4b5563">0</text>
+<line x1="70" x2="740" y1="250.00000000000003" y2="250.00000000000003" stroke="#e5e7eb"/><text x="62" y="254.00000000000003" text-anchor="end" fill="#4b5563">5,000</text>
+<line x1="70" x2="740" y1="150" y2="150" stroke="#e5e7eb"/><text x="62" y="154" text-anchor="end" fill="#4b5563">10,000</text>
+<line x1="70" x2="740" y1="50" y2="50" stroke="#e5e7eb"/><text x="62" y="54" text-anchor="end" fill="#4b5563">15,000</text>
+<text x="80" y="370" text-anchor="middle" fill="#4b5563">1</text>
+<text x="405" y="370" text-anchor="middle" fill="#4b5563">8</text>
+<text x="621.6666666666667" y="370" text-anchor="middle" fill="#4b5563">32</text>
+<text x="730" y="370" text-anchor="middle" fill="#4b5563">64</text>
+<text x="405" y="392" text-anchor="middle" fill="#111">Concurrent workers (pgbench clients)</text>
+<text transform="translate(18 200) rotate(-90)" text-anchor="middle" fill="#111">Claims per second</text>
+<path d="M80.0,300.4 L405.0,116.3 L621.7,88.0 L730.0,163.1" fill="none" stroke="#2e86ab" stroke-width="2.5"/>
+<circle cx="80.0" cy="300.4" r="3.5" fill="#2e86ab"/><circle cx="405.0" cy="116.3" r="3.5" fill="#2e86ab"/><circle cx="621.7" cy="88.0" r="3.5" fill="#2e86ab"/><circle cx="730.0" cy="163.1" r="3.5" fill="#2e86ab"/>
+<line x1="70" x2="96" y1="410" y2="410" stroke="#2e86ab" stroke-width="3"/><text x="102" y="414" fill="#111">PostgreSQL 17.12 native (arm64)</text>
+<path d="M80.0,296.1 L405.0,100.6 L621.7,79.0 L730.0,159.7" fill="none" stroke="#d1495b" stroke-width="2.5"/>
+<circle cx="80.0" cy="296.1" r="3.5" fill="#d1495b"/><circle cx="405.0" cy="100.6" r="3.5" fill="#d1495b"/><circle cx="621.7" cy="79.0" r="3.5" fill="#d1495b"/><circle cx="730.0" cy="159.7" r="3.5" fill="#d1495b"/>
+<line x1="410" x2="436" y1="410" y2="410" stroke="#d1495b" stroke-width="3"/><text x="442" y="414" fill="#111">PostgreSQL 18.7 native (arm64)</text>
+<path d="M80.0,307.5 L405.0,203.4 L621.7,226.0 L730.0,258.5" fill="none" stroke="#2e86ab" stroke-width="2.5" stroke-dasharray="7 5"/>
+<circle cx="80.0" cy="307.5" r="3.5" fill="#2e86ab"/><circle cx="405.0" cy="203.4" r="3.5" fill="#2e86ab"/><circle cx="621.7" cy="226.0" r="3.5" fill="#2e86ab"/><circle cx="730.0" cy="258.5" r="3.5" fill="#2e86ab"/>
+<line x1="70" x2="96" y1="428" y2="428" stroke="#2e86ab" stroke-width="3" stroke-dasharray="7 5"/><text x="102" y="432" fill="#111">PostgreSQL 17.12 emulated (amd64)</text>
+<path d="M80.0,297.4 L405.0,171.4 L621.7,206.4 L730.0,254.5" fill="none" stroke="#d1495b" stroke-width="2.5" stroke-dasharray="7 5"/>
+<circle cx="80.0" cy="297.4" r="3.5" fill="#d1495b"/><circle cx="405.0" cy="171.4" r="3.5" fill="#d1495b"/><circle cx="621.7" cy="206.4" r="3.5" fill="#d1495b"/><circle cx="730.0" cy="254.5" r="3.5" fill="#d1495b"/>
+<line x1="410" x2="436" y1="428" y2="428" stroke="#d1495b" stroke-width="3" stroke-dasharray="7 5"/><text x="442" y="432" fill="#111">PostgreSQL 18.3 emulated (November's image)</text>
+</svg>

@@ -1,0 +1,42 @@
+pgbench (18.7 (Debian 18.7-1.pgdg13+5))
+progress: 1.0 s, 4755.5 tps, lat 0.209 ms stddev 0.028, 0 failed
+progress: 2.0 s, 4649.0 tps, lat 0.214 ms stddev 0.028, 0 failed
+progress: 3.0 s, 4336.0 tps, lat 0.229 ms stddev 0.199, 0 failed
+progress: 4.0 s, 4378.1 tps, lat 0.227 ms stddev 0.032, 0 failed
+progress: 5.0 s, 4084.1 tps, lat 0.243 ms stddev 0.045, 0 failed
+progress: 6.0 s, 3959.1 tps, lat 0.251 ms stddev 0.038, 0 failed
+progress: 7.0 s, 3924.7 tps, lat 0.253 ms stddev 0.021, 0 failed
+progress: 8.0 s, 3736.5 tps, lat 0.266 ms stddev 0.064, 0 failed
+progress: 9.0 s, 3689.7 tps, lat 0.270 ms stddev 0.018, 0 failed
+progress: 10.0 s, 3589.9 tps, lat 0.277 ms stddev 0.168, 0 failed
+progress: 11.0 s, 3463.0 tps, lat 0.287 ms stddev 0.071, 0 failed
+progress: 12.0 s, 3405.8 tps, lat 0.292 ms stddev 0.022, 0 failed
+progress: 13.0 s, 3197.1 tps, lat 0.311 ms stddev 0.137, 0 failed
+progress: 14.0 s, 3372.1 tps, lat 0.295 ms stddev 0.026, 0 failed
+progress: 15.0 s, 3183.0 tps, lat 0.313 ms stddev 0.052, 0 failed
+progress: 16.0 s, 3205.9 tps, lat 0.311 ms stddev 0.022, 0 failed
+progress: 17.0 s, 2973.1 tps, lat 0.335 ms stddev 0.204, 0 failed
+progress: 18.0 s, 3051.8 tps, lat 0.326 ms stddev 0.027, 0 failed
+progress: 19.0 s, 2996.3 tps, lat 0.332 ms stddev 0.029, 0 failed
+progress: 20.0 s, 2947.6 tps, lat 0.338 ms stddev 0.027, 0 failed
+progress: 21.0 s, 3014.2 tps, lat 0.331 ms stddev 0.038, 0 failed
+progress: 22.0 s, 2857.2 tps, lat 0.349 ms stddev 0.044, 0 failed
+progress: 23.0 s, 2759.8 tps, lat 0.361 ms stddev 0.154, 0 failed
+progress: 24.0 s, 2792.0 tps, lat 0.357 ms stddev 0.025, 0 failed
+progress: 25.0 s, 2668.0 tps, lat 0.373 ms stddev 0.052, 0 failed
+progress: 26.0 s, 2664.0 tps, lat 0.374 ms stddev 0.027, 0 failed
+progress: 27.0 s, 2568.1 tps, lat 0.388 ms stddev 0.024, 0 failed
+progress: 28.0 s, 2531.9 tps, lat 0.393 ms stddev 0.037, 0 failed
+transaction type: /lab/workloads/skip_locked_direct.sql
+scaling factor: 1
+query mode: simple
+number of clients: 1
+number of threads: 1
+maximum number of tries: 1
+number of transactions per client: 96000
+number of transactions actually processed: 96000/96000
+number of failed transactions: 0 (0.000%)
+latency average = 0.295 ms
+latency stddev = 0.097 ms
+initial connection time = 1.785 ms
+tps = 3372.365774 (without initial connection time)

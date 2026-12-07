@@ -1,0 +1,28 @@
+# One Postgres container per variant. Same settings as ../postgres-queue-claim-locks
+# (memory and checkpoint spacing raised, durability at defaults); PG_EXTRA adds -c flags
+# for the one-setting-at-a-time variants. No per-container CPU or memory limits, for any
+# variant: every container shares the same Docker Desktop VM. SECCOMP=unconfined is needed
+# only for io_method=io_uring (Docker's default seccomp profile blocks io_uring).
+services:
+  db:
+    image: ${PG_IMAGE:-postgres:18}
+    # Set by run.mjs: the host's native platform unless a variant pins another one.
+    platform: ${PG_PLATFORM:-linux/arm64}
+    environment:
+      POSTGRES_PASSWORD: bench
+      POSTGRES_DB: bench
+      POSTGRES_INITDB_ARGS: ${INITDB_ARGS:-}
+    command: >
+      postgres
+      -c shared_buffers=1GB
+      -c max_connections=200
+      -c max_wal_size=8GB
+      -c checkpoint_timeout=30min
+      ${PG_EXTRA:-}
+    shm_size: 2g
+    security_opt:
+      - seccomp=${SECCOMP:-builtin}
+    volumes:
+      # Queue table, claim functions, reseed script, and pgbench workloads from the original benchmark.
+      - ../postgres-queue-claim-locks/sql:/sql:ro
+      - ./sql:/lab:ro

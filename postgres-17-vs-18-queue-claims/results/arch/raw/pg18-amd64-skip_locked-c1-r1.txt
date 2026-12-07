@@ -1,0 +1,87 @@
+pgbench (18.7 (Debian 18.7-1.pgdg13+5))
+progress: 1.0 s, 4617.8 tps, lat 0.210 ms stddev 0.747, 0 failed
+progress: 2.0 s, 4774.1 tps, lat 0.208 ms stddev 0.027, 0 failed
+progress: 3.0 s, 4644.6 tps, lat 0.214 ms stddev 0.021, 0 failed
+progress: 4.0 s, 4260.0 tps, lat 0.233 ms stddev 0.031, 0 failed
+progress: 5.0 s, 4391.1 tps, lat 0.226 ms stddev 0.026, 0 failed
+progress: 6.0 s, 3951.9 tps, lat 0.251 ms stddev 0.278, 0 failed
+progress: 7.0 s, 4029.1 tps, lat 0.246 ms stddev 0.034, 0 failed
+progress: 8.0 s, 3715.0 tps, lat 0.267 ms stddev 0.033, 0 failed
+progress: 9.0 s, 3601.9 tps, lat 0.276 ms stddev 0.145, 0 failed
+progress: 10.0 s, 3527.4 tps, lat 0.282 ms stddev 0.022, 0 failed
+progress: 11.0 s, 3286.7 tps, lat 0.302 ms stddev 0.098, 0 failed
+progress: 12.0 s, 3384.0 tps, lat 0.294 ms stddev 0.021, 0 failed
+progress: 13.0 s, 3673.9 tps, lat 0.270 ms stddev 0.027, 0 failed
+progress: 14.0 s, 3420.1 tps, lat 0.291 ms stddev 0.030, 0 failed
+progress: 15.0 s, 3104.9 tps, lat 0.320 ms stddev 0.074, 0 failed
+progress: 16.0 s, 3208.2 tps, lat 0.310 ms stddev 0.061, 0 failed
+progress: 17.0 s, 3176.9 tps, lat 0.313 ms stddev 0.028, 0 failed
+progress: 18.0 s, 3066.9 tps, lat 0.324 ms stddev 0.025, 0 failed
+progress: 19.0 s, 2851.0 tps, lat 0.349 ms stddev 0.219, 0 failed
+progress: 20.0 s, 2977.0 tps, lat 0.334 ms stddev 0.066, 0 failed
+progress: 21.0 s, 2837.9 tps, lat 0.350 ms stddev 0.087, 0 failed
+progress: 22.0 s, 2788.2 tps, lat 0.357 ms stddev 0.071, 0 failed
+progress: 23.0 s, 2822.0 tps, lat 0.352 ms stddev 0.120, 0 failed
+progress: 24.0 s, 2816.9 tps, lat 0.353 ms stddev 0.160, 0 failed
+progress: 25.0 s, 2777.9 tps, lat 0.358 ms stddev 0.035, 0 failed
+progress: 26.0 s, 2728.1 tps, lat 0.365 ms stddev 0.031, 0 failed
+progress: 27.0 s, 2702.1 tps, lat 0.368 ms stddev 0.022, 0 failed
+progress: 28.0 s, 2666.9 tps, lat 0.373 ms stddev 0.025, 0 failed
+progress: 29.0 s, 2505.2 tps, lat 0.397 ms stddev 0.182, 0 failed
+progress: 30.0 s, 2588.9 tps, lat 0.384 ms stddev 0.102, 0 failed
+progress: 31.0 s, 2362.9 tps, lat 0.421 ms stddev 0.185, 0 failed
+progress: 32.0 s, 2574.0 tps, lat 0.387 ms stddev 0.046, 0 failed
+progress: 33.0 s, 2651.0 tps, lat 0.375 ms stddev 0.029, 0 failed
+progress: 34.0 s, 2541.1 tps, lat 0.392 ms stddev 0.038, 0 failed
+progress: 35.0 s, 2459.9 tps, lat 0.405 ms stddev 0.026, 0 failed
+progress: 36.0 s, 2214.0 tps, lat 0.449 ms stddev 0.299, 0 failed
+progress: 37.0 s, 2434.6 tps, lat 0.409 ms stddev 0.024, 0 failed
+progress: 38.0 s, 2189.1 tps, lat 0.454 ms stddev 0.143, 0 failed
+progress: 39.0 s, 2282.1 tps, lat 0.436 ms stddev 0.248, 0 failed
+progress: 40.0 s, 2309.8 tps, lat 0.431 ms stddev 0.134, 0 failed
+progress: 41.0 s, 2245.1 tps, lat 0.443 ms stddev 0.173, 0 failed
+progress: 42.0 s, 2328.1 tps, lat 0.428 ms stddev 0.024, 0 failed
+progress: 43.0 s, 2304.0 tps, lat 0.432 ms stddev 0.019, 0 failed
+progress: 44.0 s, 2254.2 tps, lat 0.442 ms stddev 0.035, 0 failed
+progress: 45.0 s, 2273.8 tps, lat 0.438 ms stddev 0.029, 0 failed
+progress: 46.0 s, 2233.1 tps, lat 0.446 ms stddev 0.044, 0 failed
+progress: 47.0 s, 2172.8 tps, lat 0.458 ms stddev 0.038, 0 failed
+progress: 48.0 s, 2182.4 tps, lat 0.456 ms stddev 0.362, 0 failed
+progress: 49.0 s, 2116.8 tps, lat 0.470 ms stddev 0.178, 0 failed
+progress: 50.0 s, 2131.9 tps, lat 0.467 ms stddev 0.090, 0 failed
+progress: 51.0 s, 2078.2 tps, lat 0.479 ms stddev 0.155, 0 failed
+progress: 52.0 s, 2096.9 tps, lat 0.475 ms stddev 0.243, 0 failed
+progress: 53.0 s, 2131.1 tps, lat 0.467 ms stddev 0.099, 0 failed
+progress: 54.0 s, 1646.8 tps, lat 0.603 ms stddev 0.271, 0 failed
+progress: 55.0 s, 1952.2 tps, lat 0.510 ms stddev 0.129, 0 failed
+progress: 56.0 s, 1879.0 tps, lat 0.530 ms stddev 0.181, 0 failed
+progress: 57.0 s, 2039.0 tps, lat 0.488 ms stddev 0.026, 0 failed
+progress: 58.0 s, 2030.9 tps, lat 0.490 ms stddev 0.071, 0 failed
+progress: 59.0 s, 1931.0 tps, lat 0.516 ms stddev 0.185, 0 failed
+progress: 60.0 s, 1967.0 tps, lat 0.506 ms stddev 0.083, 0 failed
+progress: 61.0 s, 1884.0 tps, lat 0.529 ms stddev 0.113, 0 failed
+progress: 62.0 s, 1969.1 tps, lat 0.506 ms stddev 0.045, 0 failed
+progress: 63.0 s, 1975.9 tps, lat 0.504 ms stddev 0.028, 0 failed
+progress: 64.0 s, 1842.0 tps, lat 0.541 ms stddev 0.249, 0 failed
+progress: 65.0 s, 1938.9 tps, lat 0.514 ms stddev 0.027, 0 failed
+progress: 66.0 s, 1842.1 tps, lat 0.541 ms stddev 0.274, 0 failed
+progress: 67.0 s, 1935.2 tps, lat 0.515 ms stddev 0.053, 0 failed
+progress: 68.0 s, 1864.1 tps, lat 0.534 ms stddev 0.058, 0 failed
+progress: 69.0 s, 1787.9 tps, lat 0.557 ms stddev 0.278, 0 failed
+progress: 70.0 s, 1835.8 tps, lat 0.543 ms stddev 0.055, 0 failed
+progress: 71.0 s, 1740.2 tps, lat 0.572 ms stddev 0.174, 0 failed
+progress: 72.0 s, 1807.9 tps, lat 0.551 ms stddev 0.069, 0 failed
+progress: 73.0 s, 1830.1 tps, lat 0.545 ms stddev 0.044, 0 failed
+transaction type: /sql/workloads/skip_locked.sql
+scaling factor: 1
+query mode: simple
+number of clients: 1
+number of threads: 1
+maximum number of tries: 1
+number of transactions per client: 192000
+number of transactions actually processed: 192000/192000
+number of failed transactions: 0 (0.000%)
+latency average = 0.380 ms
+latency stddev = 0.199 ms
+initial connection time = 19.712 ms
+tps = 2614.560260 (without initial connection time)

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">
+<rect width="760" height="460" fill="#ffffff"/>
+<text x="70" y="28" font-size="16" font-weight="600" fill="#111">Queue claims per second, SKIP LOCKED, 96,000 claims per run (median of 3)</text>
+<line x1="70" x2="740" y1="350" y2="350" stroke="#e5e7eb"/><text x="62" y="354" text-anchor="end" fill="#4b5563">0</text>
+<line x1="70" x2="740" y1="275" y2="275" stroke="#e5e7eb"/><text x="62" y="279" text-anchor="end" fill="#4b5563">5,000</text>
+<line x1="70" x2="740" y1="200" y2="200" stroke="#e5e7eb"/><text x="62" y="204" text-anchor="end" fill="#4b5563">10,000</text>
+<line x1="70" x2="740" y1="125" y2="125" stroke="#e5e7eb"/><text x="62" y="129" text-anchor="end" fill="#4b5563">15,000</text>
+<line x1="70" x2="740" y1="50" y2="50" stroke="#e5e7eb"/><text x="62" y="54" text-anchor="end" fill="#4b5563">20,000</text>
+<text x="80" y="370" text-anchor="middle" fill="#4b5563">1</text>
+<text x="470" y="370" text-anchor="middle" fill="#4b5563">8</text>
+<text x="730" y="370" text-anchor="middle" fill="#4b5563">32</text>
+<text x="405" y="392" text-anchor="middle" fill="#111">Concurrent workers (pgbench clients)</text>
+<text transform="translate(18 200) rotate(-90)" text-anchor="middle" fill="#111">Claims per second</text>
+<path d="M80.0,300.4 L470.0,134.6 L730.0,117.5" fill="none" stroke="#2e86ab" stroke-width="2.5"/>
+<circle cx="80.0" cy="300.4" r="3.5" fill="#2e86ab"/><circle cx="470.0" cy="134.6" r="3.5" fill="#2e86ab"/><circle cx="730.0" cy="117.5" r="3.5" fill="#2e86ab"/>
+<line x1="70" x2="96" y1="410" y2="410" stroke="#2e86ab" stroke-width="3"/><text x="102" y="414" fill="#111">17.12 (arm64, native)</text>
+<path d="M80.0,294.2 L470.0,119.3 L730.0,115.7" fill="none" stroke="#d1495b" stroke-width="2.5"/>
+<circle cx="80.0" cy="294.2" r="3.5" fill="#d1495b"/><circle cx="470.0" cy="119.3" r="3.5" fill="#d1495b"/><circle cx="730.0" cy="115.7" r="3.5" fill="#d1495b"/>
+<line x1="410" x2="436" y1="410" y2="410" stroke="#d1495b" stroke-width="3"/><text x="442" y="414" fill="#111">18.7 (arm64, native)</text>
+</svg>

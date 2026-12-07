@@ -1,0 +1,20 @@
+pgbench (18.7 (Debian 18.7-1.pgdg13+5))
+progress: 1.0 s, 18790.7 tps, lat 0.420 ms stddev 0.112, 0 failed
+progress: 2.0 s, 17515.3 tps, lat 0.453 ms stddev 0.090, 0 failed
+progress: 3.0 s, 14982.6 tps, lat 0.531 ms stddev 0.366, 0 failed
+progress: 4.0 s, 15251.7 tps, lat 0.522 ms stddev 0.083, 0 failed
+progress: 5.0 s, 14616.3 tps, lat 0.545 ms stddev 0.087, 0 failed
+progress: 6.0 s, 13871.0 tps, lat 0.574 ms stddev 0.103, 0 failed
+transaction type: /lab/workloads/skip_locked_direct.sql
+scaling factor: 1
+query mode: prepared
+number of clients: 8
+number of threads: 4
+maximum number of tries: 1
+number of transactions per client: 12000
+number of transactions actually processed: 96000/96000
+number of failed transactions: 0 (0.000%)
+latency average = 0.502 ms
+latency stddev = 0.178 ms
+initial connection time = 4.715 ms
+tps = 15724.568459 (without initial connection time)

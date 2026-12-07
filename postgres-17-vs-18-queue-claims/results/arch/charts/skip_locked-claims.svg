@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">
+<rect width="760" height="460" fill="#ffffff"/>
+<text x="70" y="28" font-size="16" font-weight="600" fill="#111">Queue claims per second, SKIP LOCKED, 192,000 claims per run (median of 3)</text>
+<line x1="70" x2="740" y1="350" y2="350" stroke="#e5e7eb"/><text x="62" y="354" text-anchor="end" fill="#4b5563">0</text>
+<line x1="70" x2="740" y1="275" y2="275" stroke="#e5e7eb"/><text x="62" y="279" text-anchor="end" fill="#4b5563">5,000</text>
+<line x1="70" x2="740" y1="200" y2="200" stroke="#e5e7eb"/><text x="62" y="204" text-anchor="end" fill="#4b5563">10,000</text>
+<line x1="70" x2="740" y1="125" y2="125" stroke="#e5e7eb"/><text x="62" y="129" text-anchor="end" fill="#4b5563">15,000</text>
+<line x1="70" x2="740" y1="50" y2="50" stroke="#e5e7eb"/><text x="62" y="54" text-anchor="end" fill="#4b5563">20,000</text>
+<text x="80" y="370" text-anchor="middle" fill="#4b5563">1</text>
+<text x="405" y="370" text-anchor="middle" fill="#4b5563">8</text>
+<text x="621.6666666666667" y="370" text-anchor="middle" fill="#4b5563">32</text>
+<text x="730" y="370" text-anchor="middle" fill="#4b5563">64</text>
+<text x="405" y="392" text-anchor="middle" fill="#111">Concurrent workers (pgbench clients)</text>
+<text transform="translate(18 200) rotate(-90)" text-anchor="middle" fill="#111">Claims per second</text>
+<path d="M80.0,312.8 L405.0,174.7 L621.7,153.5 L730.0,209.8" fill="none" stroke="#2e86ab" stroke-width="2.5"/>
+<circle cx="80.0" cy="312.8" r="3.5" fill="#2e86ab"/><circle cx="405.0" cy="174.7" r="3.5" fill="#2e86ab"/><circle cx="621.7" cy="153.5" r="3.5" fill="#2e86ab"/><circle cx="730.0" cy="209.8" r="3.5" fill="#2e86ab"/>
+<line x1="70" x2="96" y1="410" y2="410" stroke="#2e86ab" stroke-width="3"/><text x="102" y="414" fill="#111">17.12 (arm64, native)</text>
+<path d="M80.0,309.5 L405.0,163.0 L621.7,146.7 L730.0,207.3" fill="none" stroke="#d1495b" stroke-width="2.5"/>
+<circle cx="80.0" cy="309.5" r="3.5" fill="#d1495b"/><circle cx="405.0" cy="163.0" r="3.5" fill="#d1495b"/><circle cx="621.7" cy="146.7" r="3.5" fill="#d1495b"/><circle cx="730.0" cy="207.3" r="3.5" fill="#d1495b"/>
+<line x1="410" x2="436" y1="410" y2="410" stroke="#d1495b" stroke-width="3"/><text x="442" y="414" fill="#111">18.7 (arm64, native)</text>
+<path d="M80.0,308.1 L405.0,164.9 L621.7,143.3 L730.0,205.9" fill="none" stroke="#334155" stroke-width="2.5"/>
+<circle cx="80.0" cy="308.1" r="3.5" fill="#334155"/><circle cx="405.0" cy="164.9" r="3.5" fill="#334155"/><circle cx="621.7" cy="143.3" r="3.5" fill="#334155"/><circle cx="730.0" cy="205.9" r="3.5" fill="#334155"/>
+<line x1="70" x2="96" y1="428" y2="428" stroke="#334155" stroke-width="3"/><text x="102" y="432" fill="#111">18.3 (arm64, native)</text>
+<path d="M80.0,318.1 L405.0,240.0 L621.7,257.0 L730.0,281.4" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="7 5"/>
+<circle cx="80.0" cy="318.1" r="3.5" fill="#7c3aed"/><circle cx="405.0" cy="240.0" r="3.5" fill="#7c3aed"/><circle cx="621.7" cy="257.0" r="3.5" fill="#7c3aed"/><circle cx="730.0" cy="281.4" r="3.5" fill="#7c3aed"/>
+<line x1="410" x2="436" y1="428" y2="428" stroke="#7c3aed" stroke-width="3" stroke-dasharray="7 5"/><text x="442" y="432" fill="#111">17.12 (amd64, emulated)</text>
+<path d="M80.0,310.8 L405.0,216.8 L621.7,240.8 L730.0,278.5" fill="none" stroke="#edae49" stroke-width="2.5" stroke-dasharray="7 5"/>
+<circle cx="80.0" cy="310.8" r="3.5" fill="#edae49"/><circle cx="405.0" cy="216.8" r="3.5" fill="#edae49"/><circle cx="621.7" cy="240.8" r="3.5" fill="#edae49"/><circle cx="730.0" cy="278.5" r="3.5" fill="#edae49"/>
+<line x1="70" x2="96" y1="446" y2="446" stroke="#edae49" stroke-width="3" stroke-dasharray="7 5"/><text x="102" y="450" fill="#111">18.7 (amd64, emulated)</text>
+<path d="M80.0,310.5 L405.0,216.1 L621.7,242.3 L730.0,278.4" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<circle cx="80.0" cy="310.5" r="3.5" fill="#0f766e"/><circle cx="405.0" cy="216.1" r="3.5" fill="#0f766e"/><circle cx="621.7" cy="242.3" r="3.5" fill="#0f766e"/><circle cx="730.0" cy="278.4" r="3.5" fill="#0f766e"/>
+<line x1="410" x2="436" y1="446" y2="446" stroke="#0f766e" stroke-width="3" stroke-dasharray="7 5"/><text x="442" y="450" fill="#111">18.3 (amd64, emulated)</text>
+</svg>

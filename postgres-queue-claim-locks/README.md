@@ -6,6 +6,8 @@ Article: [SKIP LOCKED vs FOR UPDATE vs Advisory Locks in Postgres Queues](https:
 
 ## Findings (November 2026)
 
+> **Correction (December 2026):** the PostgreSQL 18 results in this folder came from an `amd64` image (18.3) running under Rosetta emulation; PostgreSQL 15, 16, and 17 ran native `arm64` images. Rerun on native images at equal churn, PostgreSQL 18 claimed 4 to 13% more jobs per second than 17. Treat every `pg18` row here as emulated, including those in `results/pg18-cause/`, `results/per-claim/`, and `results/long-run/`. The rerun and how the wrong image got in: [`../postgres-17-vs-18-queue-claims/`](../postgres-17-vs-18-queue-claims/).
+
 Medians of 3 runs, PostgreSQL 17 unless noted; full tables in [`results/main/summary.md`](results/main/summary.md).
 
 | Workers | `FOR UPDATE` | `SKIP LOCKED` | Advisory (claimed) | Advisory calls with no job |
@@ -19,10 +21,10 @@ Medians of 3 runs, PostgreSQL 17 unless noted; full tables in [`results/main/sum
 
 - `FOR UPDATE` peaks at 4 to 8 workers and gets slower with every worker after that; at 64 workers, 57 of 64 sessions wait on row locks.
 - `SKIP LOCKED` scales about 3.5x to 16 workers, limited by WAL writes, then by `LWLock:BufferContent` on the queue's head pages.
-- Advisory claims return no job for 58 to 69% of calls at 64 workers; pgbench `tps` overstates rows claimed by 2.4 to 3.2x.
+- Advisory claims return no job for 58 to 64% of calls at 64 workers on PostgreSQL 15 to 17; pgbench `tps` overstates rows claimed by 2.4 to 2.7x.
 - Throughput falls 28 to 57% within a 20-second run as dead index entries pile up at the queue head; each `SKIP LOCKED` claim touched 117 to 395 buffer pages ([`per-claim.mjs`](per-claim.mjs), [`results/per-claim/`](results/per-claim/)).
 - In 150-second runs on a 5,000,000-job queue, default autovacuum never ran and throughput fell from 15,231 to about 3,100 claims/s; tuned autovacuum held about 15,800 ([`long-run.mjs`](long-run.mjs), [`results/long-run/`](results/long-run/)).
-- PostgreSQL 18 claimed 18 to 46% fewer rows than 17 with `SKIP LOCKED` at 8 to 64 workers. Data checksums and `io_method` do not explain it ([`results/pg18-cause/summary.md`](results/pg18-cause/summary.md)); the cause is not identified.
+- PostgreSQL 18 appeared 18 to 46% slower than 17 with `SKIP LOCKED` at 8 to 64 workers, and checksums and `io_method` did not explain it ([`results/pg18-cause/summary.md`](results/pg18-cause/summary.md)). The cause was the emulated image: on native images, PostgreSQL 18 was 4 to 13% faster than 17 ([`../postgres-17-vs-18-queue-claims/`](../postgres-17-vs-18-queue-claims/)).
 
 ## What is measured
 
@@ -46,7 +48,7 @@ Every run starts from the same state: the queue is truncated and refilled, vacuu
 
 ## Design choices
 
-- **Versions:** PostgreSQL 15, 16, 17, and 18, the major versions supported in November 2026, using the official `postgres` Docker images. Exact versions and image digests are in `results/*/environment.json`.
+- **Versions:** PostgreSQL 15, 16, 17, and 18, the major versions supported in November 2026, using the official `postgres` Docker images. Exact versions and image digests are in `results/*/environment.json`. The PostgreSQL 18 image was a cached `amd64` build that ran under emulation (see the correction above); the harness does not pin the platform.
 - **Default settings where they matter:** `fsync` and `synchronous_commit` stay on, so every claim is a durable commit. Data checksums follow each version's default (off before 18, on in 18), which is what a fresh install gets. Only memory and checkpoint spacing are raised, identically for every version (see [`docker-compose.yml`](docker-compose.yml)).
 - **Interleaved runs:** all versions run as separate containers at once, and every run in the matrix executes in one seeded random order, so slow drift on the host cannot line up with one version or strategy.
 - **Repeats:** 3 runs per cell; reports use the median and show the spread.
@@ -100,7 +102,7 @@ Per-transaction latency logs are not committed (hundreds of MB); rerunning regen
 
 ## Limits
 
-- **Docker Desktop on macOS** runs Postgres in a Linux VM, with pgbench in the same container. Compare strategies and versions against each other; absolute numbers will differ on a dedicated Linux server.
+- **Docker Desktop on macOS** runs Postgres in a Linux VM, with pgbench in the same container. Compare strategies and versions against each other; absolute numbers will differ on a dedicated Linux server. Check that every image runs natively before comparing versions (`SELECT version()` names the architecture).
 - **Claims only.** Jobs do no work after being claimed. With real jobs taking milliseconds or more, the claim is a smaller share of total time.
 - **No producers.** The queue is pre-filled; concurrent inserts would add index contention for every strategy.
 - **One table shape.** One partial index on `(run_at, id) WHERE status = 'queued'`, 1,000,000 rows.

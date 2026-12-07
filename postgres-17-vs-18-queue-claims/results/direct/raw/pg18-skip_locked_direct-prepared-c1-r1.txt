@@ -1,0 +1,38 @@
+pgbench (18.7 (Debian 18.7-1.pgdg13+5))
+progress: 1.0 s, 5929.5 tps, lat 0.167 ms stddev 0.034, 0 failed
+progress: 2.0 s, 5357.1 tps, lat 0.185 ms stddev 0.107, 0 failed
+progress: 3.0 s, 5388.0 tps, lat 0.184 ms stddev 0.055, 0 failed
+progress: 4.0 s, 5076.9 tps, lat 0.195 ms stddev 0.037, 0 failed
+progress: 5.0 s, 4908.0 tps, lat 0.202 ms stddev 0.017, 0 failed
+progress: 6.0 s, 4601.0 tps, lat 0.216 ms stddev 0.023, 0 failed
+progress: 7.0 s, 4398.9 tps, lat 0.226 ms stddev 0.147, 0 failed
+progress: 8.0 s, 4483.1 tps, lat 0.222 ms stddev 0.030, 0 failed
+progress: 9.0 s, 4367.0 tps, lat 0.228 ms stddev 0.023, 0 failed
+progress: 10.0 s, 4310.0 tps, lat 0.231 ms stddev 0.036, 0 failed
+progress: 11.0 s, 3984.5 tps, lat 0.250 ms stddev 0.033, 0 failed
+progress: 12.0 s, 3588.7 tps, lat 0.277 ms stddev 0.152, 0 failed
+progress: 13.0 s, 3518.8 tps, lat 0.283 ms stddev 0.085, 0 failed
+progress: 14.0 s, 3643.2 tps, lat 0.273 ms stddev 0.104, 0 failed
+progress: 15.0 s, 3701.2 tps, lat 0.269 ms stddev 0.027, 0 failed
+progress: 16.0 s, 3401.7 tps, lat 0.292 ms stddev 0.064, 0 failed
+progress: 17.0 s, 3204.9 tps, lat 0.310 ms stddev 0.101, 0 failed
+progress: 18.0 s, 3130.4 tps, lat 0.318 ms stddev 0.136, 0 failed
+progress: 19.0 s, 3266.9 tps, lat 0.305 ms stddev 0.030, 0 failed
+progress: 20.0 s, 3185.7 tps, lat 0.312 ms stddev 0.031, 0 failed
+progress: 21.0 s, 3168.1 tps, lat 0.314 ms stddev 0.030, 0 failed
+progress: 22.0 s, 2966.9 tps, lat 0.336 ms stddev 0.152, 0 failed
+progress: 23.0 s, 3112.9 tps, lat 0.320 ms stddev 0.038, 0 failed
+progress: 24.0 s, 2898.0 tps, lat 0.344 ms stddev 0.114, 0 failed
+transaction type: /lab/workloads/skip_locked_direct.sql
+scaling factor: 1
+query mode: prepared
+number of clients: 1
+number of threads: 1
+maximum number of tries: 1
+number of transactions per client: 96000
+number of transactions actually processed: 96000/96000
+number of failed transactions: 0 (0.000%)
+latency average = 0.250 ms
+latency stddev = 0.094 ms
+initial connection time = 1.506 ms
+tps = 3977.537190 (without initial connection time)

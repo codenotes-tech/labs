@@ -1,0 +1,28 @@
+pgbench (17.12 (Debian 17.12-1.pgdg13+1))
+progress: 1.0 s, 14770.3 tps, lat 2.114 ms stddev 1.441, 0 failed
+progress: 2.0 s, 15909.9 tps, lat 2.007 ms stddev 1.209, 0 failed
+progress: 3.0 s, 16411.0 tps, lat 1.942 ms stddev 1.085, 0 failed
+progress: 4.0 s, 15834.9 tps, lat 2.012 ms stddev 1.081, 0 failed
+progress: 5.0 s, 15114.6 tps, lat 2.107 ms stddev 1.068, 0 failed
+progress: 6.0 s, 14133.1 tps, lat 2.253 ms stddev 1.247, 0 failed
+progress: 7.0 s, 13821.5 tps, lat 2.304 ms stddev 1.118, 0 failed
+progress: 8.0 s, 12933.6 tps, lat 2.457 ms stddev 1.161, 0 failed
+progress: 9.0 s, 12435.3 tps, lat 2.559 ms stddev 1.373, 0 failed
+progress: 10.0 s, 11391.0 tps, lat 2.787 ms stddev 1.455, 0 failed
+progress: 11.0 s, 10122.9 tps, lat 3.145 ms stddev 1.564, 0 failed
+progress: 12.0 s, 10802.3 tps, lat 2.944 ms stddev 1.392, 0 failed
+progress: 13.0 s, 10701.1 tps, lat 2.975 ms stddev 1.362, 0 failed
+progress: 14.0 s, 10492.1 tps, lat 3.033 ms stddev 1.417, 0 failed
+transaction type: /sql/workloads/skip_locked.sql
+scaling factor: 1
+query mode: simple
+number of clients: 32
+number of threads: 4
+maximum number of tries: 1
+number of transactions per client: 6000
+number of transactions actually processed: 192000/192000
+number of failed transactions: 0 (0.000%)
+latency average = 2.423 ms
+latency stddev = 1.341 ms
+initial connection time = 20.194 ms
+tps = 13057.745089 (without initial connection time)

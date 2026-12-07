@@ -1,0 +1,39 @@
+pgbench (18.7 (Debian 18.7-1.pgdg13+5))
+progress: 1.0 s, 5685.4 tps, lat 0.174 ms stddev 0.030, 0 failed
+progress: 2.0 s, 5463.1 tps, lat 0.182 ms stddev 0.018, 0 failed
+progress: 3.0 s, 5021.8 tps, lat 0.198 ms stddev 0.025, 0 failed
+progress: 4.0 s, 4909.2 tps, lat 0.202 ms stddev 0.017, 0 failed
+progress: 5.0 s, 4649.9 tps, lat 0.214 ms stddev 0.041, 0 failed
+progress: 6.0 s, 4360.0 tps, lat 0.228 ms stddev 0.137, 0 failed
+progress: 7.0 s, 4368.4 tps, lat 0.228 ms stddev 0.172, 0 failed
+progress: 8.0 s, 4092.8 tps, lat 0.243 ms stddev 0.039, 0 failed
+progress: 9.0 s, 4069.0 tps, lat 0.244 ms stddev 0.069, 0 failed
+progress: 10.0 s, 3929.7 tps, lat 0.253 ms stddev 0.018, 0 failed
+progress: 11.0 s, 3801.0 tps, lat 0.262 ms stddev 0.024, 0 failed
+progress: 12.0 s, 3778.4 tps, lat 0.263 ms stddev 0.021, 0 failed
+progress: 13.0 s, 3649.8 tps, lat 0.273 ms stddev 0.020, 0 failed
+progress: 14.0 s, 3544.8 tps, lat 0.281 ms stddev 0.022, 0 failed
+progress: 15.0 s, 3355.1 tps, lat 0.297 ms stddev 0.024, 0 failed
+progress: 16.0 s, 3137.8 tps, lat 0.317 ms stddev 0.175, 0 failed
+progress: 17.0 s, 3155.2 tps, lat 0.316 ms stddev 0.138, 0 failed
+progress: 18.0 s, 3042.1 tps, lat 0.327 ms stddev 0.057, 0 failed
+progress: 19.0 s, 3055.2 tps, lat 0.326 ms stddev 0.022, 0 failed
+progress: 20.0 s, 3025.7 tps, lat 0.329 ms stddev 0.020, 0 failed
+progress: 21.0 s, 2954.2 tps, lat 0.337 ms stddev 0.025, 0 failed
+progress: 22.0 s, 2876.9 tps, lat 0.346 ms stddev 0.020, 0 failed
+progress: 23.0 s, 2664.8 tps, lat 0.374 ms stddev 0.215, 0 failed
+progress: 24.0 s, 2791.9 tps, lat 0.357 ms stddev 0.044, 0 failed
+progress: 25.0 s, 2742.3 tps, lat 0.363 ms stddev 0.025, 0 failed
+transaction type: /sql/workloads/skip_locked.sql
+scaling factor: 1
+query mode: simple
+number of clients: 1
+number of threads: 1
+maximum number of tries: 1
+number of transactions per client: 96000
+number of transactions actually processed: 96000/96000
+number of failed transactions: 0 (0.000%)
+latency average = 0.267 ms
+latency stddev = 0.104 ms
+initial connection time = 1.899 ms
+tps = 3730.550571 (without initial connection time)
