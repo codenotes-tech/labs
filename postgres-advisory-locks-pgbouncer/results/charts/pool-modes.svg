@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">
+<rect width="760" height="460" fill="#ffffff"/>
+<text x="64" y="28" font-size="16" font-weight="600" fill="#111">Grants that went to a second winner (16 workers, one key, median of 3 runs)</text>
+<line x1="64" x2="744" y1="342" y2="342" stroke="#e5e7eb"/><text x="56" y="346" text-anchor="end" fill="#4b5563">0%</text>
+<line x1="64" x2="744" y1="269.5" y2="269.5" stroke="#e5e7eb"/><text x="56" y="273.5" text-anchor="end" fill="#4b5563">25%</text>
+<line x1="64" x2="744" y1="197" y2="197" stroke="#e5e7eb"/><text x="56" y="201" text-anchor="end" fill="#4b5563">50%</text>
+<line x1="64" x2="744" y1="124.5" y2="124.5" stroke="#e5e7eb"/><text x="56" y="128.5" text-anchor="end" fill="#4b5563">75%</text>
+<line x1="64" x2="744" y1="52" y2="52" stroke="#e5e7eb"/><text x="56" y="56" text-anchor="end" fill="#4b5563">100%</text>
+<text transform="translate(18 197) rotate(-90)" text-anchor="middle" fill="#111">Double winners, % of grants</text>
+<rect x="87.66666666666666" y="342" width="30" height="0" fill="#c9485b"/><text x="102.66666666666666" y="336" text-anchor="middle" fill="#111" font-size="12">0</text>
+<rect x="123.66666666666666" y="342" width="30" height="0" fill="#2a7fa8"/><text x="138.66666666666666" y="336" text-anchor="middle" fill="#111" font-size="12">0</text>
+<text x="120.66666666666666" y="362" text-anchor="middle" fill="#374151">Direct to</text>
+<text x="120.66666666666666" y="378" text-anchor="middle" fill="#374151">PostgreSQL</text>
+<rect x="201" y="342" width="30" height="0" fill="#c9485b"/><text x="216" y="336" text-anchor="middle" fill="#111" font-size="12">0</text>
+<rect x="237" y="342" width="30" height="0" fill="#2a7fa8"/><text x="252" y="336" text-anchor="middle" fill="#111" font-size="12">0</text>
+<text x="234" y="362" text-anchor="middle" fill="#374151">Session</text>
+<text x="234" y="378" text-anchor="middle" fill="#374151">pooling</text>
+<rect x="314.3333333333333" y="52.78351345136813" width="30" height="289.21648654863185" fill="#c9485b"/><text x="329.3333333333333" y="46.78351345136813" text-anchor="middle" fill="#111" font-size="12">99.7</text>
+<rect x="350.3333333333333" y="342" width="30" height="0" fill="#2a7fa8"/><text x="365.3333333333333" y="336" text-anchor="middle" fill="#111" font-size="12">0</text>
+<text x="347.3333333333333" y="362" text-anchor="middle" fill="#374151">Transaction</text>
+<text x="347.3333333333333" y="378" text-anchor="middle" fill="#374151">pooling, pool 4</text>
+<rect x="427.66666666666663" y="71.43906249999999" width="30" height="270.5609375" fill="#c9485b"/><text x="442.66666666666663" y="65.43906249999999" text-anchor="middle" fill="#111" font-size="12">93</text>
+<rect x="463.66666666666663" y="342" width="30" height="0" fill="#2a7fa8"/><text x="478.66666666666663" y="336" text-anchor="middle" fill="#111" font-size="12">0</text>
+<text x="460.66666666666663" y="362" text-anchor="middle" fill="#374151">Transaction</text>
+<text x="460.66666666666663" y="378" text-anchor="middle" fill="#374151">pooling, pool 16</text>
+<rect x="541" y="52.8019911504425" width="30" height="289.1980088495575" fill="#c9485b"/><text x="556" y="46.8019911504425" text-anchor="middle" fill="#111" font-size="12">99.7</text>
+<text x="596" y="336" text-anchor="start" fill="#2a7fa8" font-size="12" transform="rotate(-90 596 336)">BEGIN rejected</text>
+<text x="574" y="362" text-anchor="middle" fill="#374151">Statement</text>
+<text x="574" y="378" text-anchor="middle" fill="#374151">pooling</text>
+<rect x="654.3333333333333" y="52.07020091987411" width="30" height="289.9297990801259" fill="#c9485b"/><text x="669.3333333333333" y="46.07020091987411" text-anchor="middle" fill="#111" font-size="12">100</text>
+<rect x="690.3333333333333" y="342" width="30" height="0" fill="#2a7fa8"/><text x="705.3333333333333" y="336" text-anchor="middle" fill="#111" font-size="12">0</text>
+<text x="687.3333333333333" y="362" text-anchor="middle" fill="#374151">Transaction +</text>
+<text x="687.3333333333333" y="378" text-anchor="middle" fill="#374151">reset always</text>
+<rect x="64" y="420" width="14" height="14" fill="#c9485b"/><text x="84" y="432" fill="#111">Session lock: pg_try_advisory_lock, work, pg_advisory_unlock</text>
+<rect x="64" y="440" width="14" height="14" fill="#2a7fa8"/><text x="84" y="452" fill="#111">Transaction lock: BEGIN, pg_try_advisory_xact_lock, work, COMMIT</text>
+</svg>

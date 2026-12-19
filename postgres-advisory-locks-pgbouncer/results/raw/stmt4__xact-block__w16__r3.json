@@ -1,0 +1,42 @@
+{
+  "cell": {
+    "path": "stmt4",
+    "lock": "xact-block",
+    "workers": 16,
+    "durationS": 15,
+    "holdMs": 5,
+    "key": 42
+  },
+  "startedAt": "2026-12-19T14:45:09.800Z",
+  "elapsedS": 15.09,
+  "attempts": 2481,
+  "acquired": 0,
+  "lost": 0,
+  "overlapAcquisitions": 0,
+  "maxHolders": 0,
+  "unlockTrue": 0,
+  "unlockFalse": 0,
+  "unlockOnOtherBackend": 0,
+  "unlockTrueOnOtherBackend": 0,
+  "lockTimeouts": 0,
+  "errors": {
+    "08P01: transaction blocks not allowed in statement pooling mode": 2481
+  },
+  "notices": {},
+  "reconnects": 2481,
+  "lockBackends": {},
+  "serverBackendsThatGranted": 0,
+  "acquireWait": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "max": null
+  },
+  "leakedWhileConnected": [],
+  "leakedAfterDisconnect": [],
+  "repeat": 3,
+  "loadBefore": {
+    "host": 7.43408203125,
+    "vm": 1.2
+  }
+}

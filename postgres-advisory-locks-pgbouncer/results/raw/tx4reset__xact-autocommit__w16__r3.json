@@ -1,0 +1,47 @@
+{
+  "cell": {
+    "path": "tx4reset",
+    "lock": "xact-autocommit",
+    "workers": 16,
+    "durationS": 15,
+    "holdMs": 5,
+    "key": 42
+  },
+  "startedAt": "2026-12-19T14:36:38.672Z",
+  "elapsedS": 15,
+  "attempts": 31096,
+  "acquired": 28935,
+  "lost": 2161,
+  "overlapAcquisitions": 28050,
+  "maxHolders": 16,
+  "unlockTrue": 0,
+  "unlockFalse": 0,
+  "unlockOnOtherBackend": 0,
+  "unlockTrueOnOtherBackend": 0,
+  "lockTimeouts": 0,
+  "errors": {},
+  "notices": {
+    "NOTICE: No server connection available in postgres backend, client being queued": 1
+  },
+  "reconnects": 0,
+  "lockBackends": {
+    "22258": 7284,
+    "22259": 7206,
+    "22260": 7245,
+    "22261": 7200
+  },
+  "serverBackendsThatGranted": 4,
+  "acquireWait": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "max": null
+  },
+  "leakedWhileConnected": [],
+  "leakedAfterDisconnect": [],
+  "repeat": 3,
+  "loadBefore": {
+    "host": 3.8056640625,
+    "vm": 1.38
+  }
+}

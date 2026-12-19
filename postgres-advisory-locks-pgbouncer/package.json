@@ -1,0 +1,9 @@
+{
+  "name": "postgres-advisory-locks-pgbouncer-lab",
+  "private": true,
+  "type": "module",
+  "description": "One-winner advisory-lock checkout through PgBouncer pool modes, run by run.mjs",
+  "dependencies": {
+    "pg": "8.23.1"
+  }
+}

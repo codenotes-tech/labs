@@ -1,0 +1,78 @@
+{
+  "recordedAt": "2026-12-19T14:46:40.544Z",
+  "cell": {
+    "path": "tx4",
+    "lock": "session-try",
+    "workers": 16,
+    "durationS": 5,
+    "holdMs": 5
+  },
+  "leakedAfterRun": [
+    {
+      "pid": 31796,
+      "application_name": "w-tx4",
+      "state": "idle",
+      "granted": true
+    }
+  ],
+  "waitS": 30,
+  "atStart": [
+    {
+      "pid": 31796,
+      "application_name": "w-tx4",
+      "state": "idle",
+      "state_change": "2026-12-19T14:46:08.588Z",
+      "granted": true
+    }
+  ],
+  "afterWait": [
+    {
+      "pid": 31796,
+      "application_name": "w-tx4",
+      "state": "idle",
+      "state_change": "2026-12-19T14:46:08.588Z",
+      "granted": true
+    }
+  ],
+  "tries": [
+    {
+      "via": "pgbouncer tx4",
+      "got": false,
+      "pid": 31799
+    },
+    {
+      "via": "pgbouncer tx4",
+      "got": false,
+      "pid": 31799
+    },
+    {
+      "via": "pgbouncer tx4",
+      "got": false,
+      "pid": 31799
+    },
+    {
+      "via": "pgbouncer tx4",
+      "got": false,
+      "pid": 31799
+    },
+    {
+      "via": "pgbouncer tx4",
+      "got": false,
+      "pid": 31799
+    },
+    {
+      "via": "direct",
+      "got": false,
+      "pid": 32048
+    }
+  ],
+  "atEnd": [
+    {
+      "pid": 31796,
+      "application_name": "w-tx4",
+      "state": "idle",
+      "state_change": "2026-12-19T14:46:08.588Z",
+      "granted": true
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "cell": {
+    "path": "stmt4",
+    "lock": "session-try",
+    "workers": 16,
+    "durationS": 15,
+    "holdMs": 5,
+    "key": 42
+  },
+  "startedAt": "2026-12-19T14:44:16.597Z",
+  "elapsedS": 15.01,
+  "attempts": 71425,
+  "acquired": 18080,
+  "lost": 53345,
+  "overlapAcquisitions": 18030,
+  "maxHolders": 12,
+  "unlockTrue": 4502,
+  "unlockFalse": 13578,
+  "unlockOnOtherBackend": 13578,
+  "unlockTrueOnOtherBackend": 0,
+  "lockTimeouts": 0,
+  "errors": {},
+  "notices": {
+    "WARNING: you don't own a lock of type ExclusiveLock": 13578
+  },
+  "reconnects": 0,
+  "lockBackends": {
+    "26171": 18080
+  },
+  "serverBackendsThatGranted": 1,
+  "acquireWait": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "max": null
+  },
+  "leakedWhileConnected": [
+    {
+      "pid": 26171,
+      "application_name": "w-stmt4",
+      "state": "idle",
+      "granted": true
+    }
+  ],
+  "leakedAfterDisconnect": [
+    {
+      "pid": 26171,
+      "application_name": "w-stmt4",
+      "state": "idle",
+      "granted": true
+    }
+  ],
+  "repeat": 3,
+  "loadBefore": {
+    "host": 4.974609375,
+    "vm": 1.22
+  }
+}

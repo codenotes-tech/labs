@@ -1,0 +1,50 @@
+# PostgreSQL 18.7, two PgBouncer processes in front of it, and a Node runner, all native
+# arm64 and pinned by digest (the PostgreSQL ref is the per-platform manifest used in
+# ../postgres-17-vs-18-queue-claims). run.mjs starts the stack, then runs one cell at a time
+# with `docker compose run --rm runner node worker.mjs <cell>`.
+services:
+  db:
+    image: postgres@sha256:a86f3436d25922261becd750696f3d8212ee14164b87793f408c85011cad3b5a
+    platform: linux/arm64
+    environment:
+      POSTGRES_PASSWORD: bench
+      POSTGRES_DB: bench
+    command: postgres -c max_connections=200
+    volumes:
+      - ./sql/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-U', 'postgres', '-d', 'bench']
+      interval: 1s
+      retries: 60
+
+  # Session, transaction (pool 4 and 16), and statement pooling; defaults otherwise.
+  pgbouncer:
+    build: ./pgbouncer
+    platform: linux/arm64
+    command: ['/etc/pgbouncer/pgbouncer.ini']
+    volumes:
+      - ./pgbouncer/pgbouncer.ini:/etc/pgbouncer/pgbouncer.ini:ro
+      - ./pgbouncer/userlist.txt:/etc/pgbouncer/userlist.txt:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # Transaction pooling with server_reset_query_always = 1 (DISCARD ALL after every transaction).
+  pgbouncer_reset:
+    build: ./pgbouncer
+    platform: linux/arm64
+    command: ['/etc/pgbouncer/pgbouncer.ini']
+    volumes:
+      - ./pgbouncer/pgbouncer-reset-always.ini:/etc/pgbouncer/pgbouncer.ini:ro
+      - ./pgbouncer/userlist.txt:/etc/pgbouncer/userlist.txt:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+  runner:
+    build: .
+    platform: linux/arm64
+    volumes:
+      - ./worker.mjs:/lab/worker.mjs:ro
+      - ./leak-check.mjs:/lab/leak-check.mjs:ro
+    profiles: ['run']

@@ -1,0 +1,47 @@
+{
+  "cell": {
+    "path": "tx4reset",
+    "lock": "session-block",
+    "workers": 16,
+    "durationS": 15,
+    "holdMs": 5,
+    "key": 42
+  },
+  "startedAt": "2026-12-19T14:29:00.942Z",
+  "elapsedS": 15.01,
+  "attempts": 32109,
+  "acquired": 32109,
+  "lost": 0,
+  "overlapAcquisitions": 30460,
+  "maxHolders": 16,
+  "unlockTrue": 0,
+  "unlockFalse": 32109,
+  "unlockOnOtherBackend": 27192,
+  "unlockTrueOnOtherBackend": 0,
+  "lockTimeouts": 0,
+  "errors": {},
+  "notices": {
+    "WARNING: you don't own a lock of type ExclusiveLock": 32109
+  },
+  "reconnects": 0,
+  "lockBackends": {
+    "18406": 7992,
+    "18407": 8070,
+    "18408": 8043,
+    "18409": 8004
+  },
+  "serverBackendsThatGranted": 4,
+  "acquireWait": {
+    "n": 32109,
+    "p50": 0.9,
+    "p95": 1.5,
+    "max": 11.7
+  },
+  "leakedWhileConnected": [],
+  "leakedAfterDisconnect": [],
+  "repeat": 2,
+  "loadBefore": {
+    "host": 3.59130859375,
+    "vm": 1.39
+  }
+}

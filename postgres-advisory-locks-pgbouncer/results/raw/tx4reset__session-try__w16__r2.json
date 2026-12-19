@@ -1,0 +1,48 @@
+{
+  "cell": {
+    "path": "tx4reset",
+    "lock": "session-try",
+    "workers": 16,
+    "durationS": 15,
+    "holdMs": 5,
+    "key": 42
+  },
+  "startedAt": "2026-12-19T14:28:43.457Z",
+  "elapsedS": 15.01,
+  "attempts": 61298,
+  "acquired": 23446,
+  "lost": 37852,
+  "overlapAcquisitions": 23439,
+  "maxHolders": 14,
+  "unlockTrue": 0,
+  "unlockFalse": 23446,
+  "unlockOnOtherBackend": 17497,
+  "unlockTrueOnOtherBackend": 0,
+  "lockTimeouts": 0,
+  "errors": {},
+  "notices": {
+    "WARNING: you don't own a lock of type ExclusiveLock": 23446,
+    "NOTICE: No server connection available in postgres backend, client being queued": 5
+  },
+  "reconnects": 0,
+  "lockBackends": {
+    "18268": 5618,
+    "18269": 6018,
+    "18270": 5755,
+    "18271": 6055
+  },
+  "serverBackendsThatGranted": 4,
+  "acquireWait": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "max": null
+  },
+  "leakedWhileConnected": [],
+  "leakedAfterDisconnect": [],
+  "repeat": 2,
+  "loadBefore": {
+    "host": 4.14794921875,
+    "vm": 1.36
+  }
+}

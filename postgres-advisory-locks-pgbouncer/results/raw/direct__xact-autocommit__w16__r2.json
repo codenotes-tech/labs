@@ -1,0 +1,57 @@
+{
+  "cell": {
+    "path": "direct",
+    "lock": "xact-autocommit",
+    "workers": 16,
+    "durationS": 15,
+    "holdMs": 5,
+    "key": 42
+  },
+  "startedAt": "2026-12-19T14:32:50.011Z",
+  "elapsedS": 15.01,
+  "attempts": 30929,
+  "acquired": 28542,
+  "lost": 2387,
+  "overlapAcquisitions": 27750,
+  "maxHolders": 16,
+  "unlockTrue": 0,
+  "unlockFalse": 0,
+  "unlockOnOtherBackend": 0,
+  "unlockTrueOnOtherBackend": 0,
+  "lockTimeouts": 0,
+  "errors": {},
+  "notices": {},
+  "reconnects": 0,
+  "lockBackends": {
+    "20320": 1785,
+    "20321": 1790,
+    "20322": 1783,
+    "20323": 1784,
+    "20324": 1786,
+    "20325": 1782,
+    "20326": 1790,
+    "20327": 1790,
+    "20328": 1778,
+    "20329": 1784,
+    "20330": 1787,
+    "20331": 1777,
+    "20332": 1780,
+    "20333": 1773,
+    "20334": 1789,
+    "20335": 1784
+  },
+  "serverBackendsThatGranted": 16,
+  "acquireWait": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "max": null
+  },
+  "leakedWhileConnected": [],
+  "leakedAfterDisconnect": [],
+  "repeat": 2,
+  "loadBefore": {
+    "host": 3.33837890625,
+    "vm": 1.32
+  }
+}

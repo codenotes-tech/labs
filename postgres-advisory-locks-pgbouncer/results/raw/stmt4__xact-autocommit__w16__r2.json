@@ -1,0 +1,45 @@
+{
+  "cell": {
+    "path": "stmt4",
+    "lock": "xact-autocommit",
+    "workers": 16,
+    "durationS": 15,
+    "holdMs": 5,
+    "key": 42
+  },
+  "startedAt": "2026-12-19T14:28:25.999Z",
+  "elapsedS": 15,
+  "attempts": 29896,
+  "acquired": 28024,
+  "lost": 1872,
+  "overlapAcquisitions": 26996,
+  "maxHolders": 16,
+  "unlockTrue": 0,
+  "unlockFalse": 0,
+  "unlockOnOtherBackend": 0,
+  "unlockTrueOnOtherBackend": 0,
+  "lockTimeouts": 0,
+  "errors": {},
+  "notices": {},
+  "reconnects": 0,
+  "lockBackends": {
+    "18123": 6985,
+    "18124": 7049,
+    "18125": 6914,
+    "18126": 7076
+  },
+  "serverBackendsThatGranted": 4,
+  "acquireWait": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "max": null
+  },
+  "leakedWhileConnected": [],
+  "leakedAfterDisconnect": [],
+  "repeat": 2,
+  "loadBefore": {
+    "host": 4.50244140625,
+    "vm": 1.54
+  }
+}

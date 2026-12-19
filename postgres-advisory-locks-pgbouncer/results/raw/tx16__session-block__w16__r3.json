@@ -1,0 +1,58 @@
+{
+  "cell": {
+    "path": "tx16",
+    "lock": "session-block",
+    "workers": 16,
+    "durationS": 15,
+    "holdMs": 5,
+    "key": 42
+  },
+  "startedAt": "2026-12-19T14:43:05.951Z",
+  "elapsedS": 15.16,
+  "attempts": 1600,
+  "acquired": 1525,
+  "lost": 0,
+  "overlapAcquisitions": 77,
+  "maxHolders": 9,
+  "unlockTrue": 1497,
+  "unlockFalse": 28,
+  "unlockOnOtherBackend": 28,
+  "unlockTrueOnOtherBackend": 0,
+  "lockTimeouts": 75,
+  "errors": {},
+  "notices": {
+    "WARNING: you don't own a lock of type ExclusiveLock": 28
+  },
+  "reconnects": 0,
+  "lockBackends": {
+    "25543": 1525
+  },
+  "serverBackendsThatGranted": 1,
+  "acquireWait": {
+    "n": 1525,
+    "p50": 0.6,
+    "p95": 3,
+    "max": 8.6
+  },
+  "leakedWhileConnected": [
+    {
+      "pid": 25543,
+      "application_name": "w-tx16",
+      "state": "idle",
+      "granted": true
+    }
+  ],
+  "leakedAfterDisconnect": [
+    {
+      "pid": 25543,
+      "application_name": "w-tx16",
+      "state": "idle",
+      "granted": true
+    }
+  ],
+  "repeat": 3,
+  "loadBefore": {
+    "host": 4.63671875,
+    "vm": 1.03
+  }
+}

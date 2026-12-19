@@ -1,0 +1,45 @@
+{
+  "cell": {
+    "path": "tx4reset",
+    "lock": "xact-block",
+    "workers": 16,
+    "durationS": 15,
+    "holdMs": 5,
+    "key": 42
+  },
+  "startedAt": "2026-12-19T14:29:35.926Z",
+  "elapsedS": 15.11,
+  "attempts": 2235,
+  "acquired": 2235,
+  "lost": 0,
+  "overlapAcquisitions": 0,
+  "maxHolders": 1,
+  "unlockTrue": 0,
+  "unlockFalse": 0,
+  "unlockOnOtherBackend": 0,
+  "unlockTrueOnOtherBackend": 0,
+  "lockTimeouts": 0,
+  "errors": {},
+  "notices": {},
+  "reconnects": 0,
+  "lockBackends": {
+    "18698": 560,
+    "18699": 559,
+    "18700": 558,
+    "18701": 558
+  },
+  "serverBackendsThatGranted": 4,
+  "acquireWait": {
+    "n": 2235,
+    "p50": 19.1,
+    "p95": 25.3,
+    "max": 35.6
+  },
+  "leakedWhileConnected": [],
+  "leakedAfterDisconnect": [],
+  "repeat": 2,
+  "loadBefore": {
+    "host": 4.5380859375,
+    "vm": 1.24
+  }
+}

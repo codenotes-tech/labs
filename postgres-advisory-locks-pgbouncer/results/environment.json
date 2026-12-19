@@ -1,0 +1,31 @@
+{
+  "recordedAt": "2026-12-19T14:14:34.670Z",
+  "host": {
+    "cpu": "Apple M1 Pro",
+    "cores": 10,
+    "memoryGB": 16,
+    "macOS": "26.7.4"
+  },
+  "docker": "29.7.2 linux/arm64",
+  "dockerVM": {
+    "cpus": 8,
+    "memoryGB": 13.631175994873047
+  },
+  "postgres": {
+    "version": "PostgreSQL 18.7 (Debian 18.7-1.pgdg13+5) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+    "arch": "aarch64",
+    "image": "postgres@sha256:a86f3436d25922261becd750696f3d8212ee14164b87793f408c85011cad3b5a"
+  },
+  "pgbouncer": {
+    "version": "PgBouncer 1.26.2",
+    "arch": "aarch64",
+    "imageId": "sha256:13801d7bec201e27ad8aca0d422eb446e8d549907f70195765b32f30348cf5df"
+  },
+  "runner": {
+    "node": "v24.16.0",
+    "pg": "8.23.1",
+    "arch": "aarch64",
+    "image": "node:24.16.0-bookworm@sha256:8530f76a96d88820d288761f022e318970dda93d01536919fbc16076b7983e63"
+  },
+  "databaseSettings": "{lock_timeout=3s,statement_timeout=15s}"
+}

@@ -1,0 +1,58 @@
+{
+  "cell": {
+    "path": "tx4",
+    "lock": "session-try",
+    "workers": 8,
+    "durationS": 15,
+    "holdMs": 5,
+    "key": 42
+  },
+  "startedAt": "2026-12-19T14:37:48.555Z",
+  "elapsedS": 15,
+  "attempts": 32385,
+  "acquired": 8006,
+  "lost": 24379,
+  "overlapAcquisitions": 7791,
+  "maxHolders": 8,
+  "unlockTrue": 2031,
+  "unlockFalse": 5975,
+  "unlockOnOtherBackend": 5975,
+  "unlockTrueOnOtherBackend": 0,
+  "lockTimeouts": 0,
+  "errors": {},
+  "notices": {
+    "WARNING: you don't own a lock of type ExclusiveLock": 5975
+  },
+  "reconnects": 0,
+  "lockBackends": {
+    "22821": 8006
+  },
+  "serverBackendsThatGranted": 1,
+  "acquireWait": {
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "max": null
+  },
+  "leakedWhileConnected": [
+    {
+      "pid": 22821,
+      "application_name": "w-tx4",
+      "state": "idle",
+      "granted": true
+    }
+  ],
+  "leakedAfterDisconnect": [
+    {
+      "pid": 22821,
+      "application_name": "w-tx4",
+      "state": "idle",
+      "granted": true
+    }
+  ],
+  "repeat": 3,
+  "loadBefore": {
+    "host": 3.578125,
+    "vm": 0.85
+  }
+}
